@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Интерстеллар",
+    "url": "https://rutube.ru/video/a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4/",
+    "genre": "Фантастика",
+    "year": 2014,
+    "poster": "https://example.com/interstellar.jpg",
+    "description": "Короткое описание фильма"
+  },
+  {
+    "title": "Закрытое видео",
+    "url": "https://rutube.ru/video/private/ID_ВИДЕО/?p=КЛЮЧ_ДОСТУПА",
+    "genre": "Драма",
+    "year": 2024
+  }
+]
